@@ -2,7 +2,7 @@
   "name": "4S Ismail Petra 2 Ibu Bapa",
   "short_name": "4S Ibu Bapa",
   "description": "Portal Ibu Bapa · SK Ismail Petra 2",
-  "id": "./",
+  "id": "/4s-ismailpetra2/ibubapa/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

@@ -2,7 +2,7 @@
   "name": "4S Ismail Petra 2 Guru",
   "short_name": "4S Guru",
   "description": "Sistem Pintar Sekolah · Warga Sekolah",
-  "id": "./",
+  "id": "/4s-ismailpetra2/guru/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
